@@ -2,6 +2,8 @@
 
 A self-contained, mobile-first **3D frosted-glass Spotify-style karaoke lyric video generator** built in pure HTML5 Canvas, CSS, and JavaScript. No backend, no Python, and no FFmpeg required — runs and exports crisp **1080×1920 (9:16) 30fps MP4** videos directly in the browser.
 
+[![Live Preview](https://img.shields.io/badge/LIVE_PREVIEW-f59e0b?style=for-the-badge)](https://nsxstudio.github.io/stress-relief-spotify-lyrics/)
+
 ## Features
 - **3D Frosted-Glass UI:** Dynamic floating glass card with animated liquid aurora orbs, specular rim lighting, subtle anti-banding film grain, and beat-reactive motion.
 - **Word-by-Word Karaoke Sync:** Smoothly scrolling lyrics with alpha-feathered top/bottom dissolve masks, active-word glow, and micro-scale pulse.
@@ -10,20 +12,16 @@ A self-contained, mobile-first **3D frosted-glass Spotify-style karaoke lyric vi
 - **Hardware MP4 Export (`WebCodecs`):** Deterministic 1080×1920 @ 30fps H.264 (`avc1`) encoding with a pure-JS MP4 muxer directly on mobile or desktop.
 - **Dual Themes:** Switch between **Crimson Glass** and **Cyber Aurora**.
 
-## Quick Start
-1. Clone or download the repository:
-   ```bash
-   git clone [https://github.com/nsxstudio/stress-relief-spotify-lyrics.git](https://github.com/nsxstudio/stress-relief-spotify-lyrics.git)
-   ```
-2. Open `index.html` in any modern browser (Chrome, Edge, Safari, or HopWeb on Android).
-3. Tap **MP3** to load your audio clip.
-4. *(Optional)* Tap **Sync** to re-time words, **Theme** to switch palettes, or **Code** to enable the split-screen view.
-5. Tap **Save MP4** to render and download `stress-relief-spotify-lyrics.mp4`.
+## Run Locally
+```bash
+git clone [https://github.com/nsxstudio/stress-relief-spotify-lyrics.git](https://github.com/nsxstudio/stress-relief-spotify-lyrics.git)
+cd stress-relief-spotify-lyrics
+npx serve .
+```
 
 ## Tech Stack
-- **HTML5 Canvas 2D** (2× supersampled offscreen lyric masking & procedural glass rendering)
-- **WebCodecs API (`VideoEncoder`)** + custom pure-JavaScript MP4 muxer
-- **Vanilla CSS3** (Glassmorphic floating mobile controls)
+- **Engine:** Vanilla HTML5, CSS3 & HTML5 Canvas 2D (2× supersampled offscreen lyric masking & procedural glass rendering)
+- **Video Export:** Browser WebCodecs API (`VideoEncoder`) + pure-JS MP4 muxer
 
 ## Author
 Built by **Nischay Soni** — [NSX Studio](https://nsxstudio.unaux.com) • [@nischaykrsoni.dev](https://instagram.com/nischaykrsoni.dev)
