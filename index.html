@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Stress Relief • Glass Lyrics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <pre id="code"></pre>
+  <div id="mark">NSX</div>
+
+  <div id="syncOverlay">
+    <div id="syncWord">Tap on each word</div>
+    <button id="tapBtn">TAP WORD</button>
+    <button id="syncDone">Done</button>
+  </div>
+
+  <div id="bar">
+    <div id="scrub" aria-label="Timeline"><div><span id="fill"></span></div></div>
+    <div class="row">
+      <label class="fileBtn">MP3<input id="mp3Input" type="file" accept="audio/*"></label>
+      <button id="syncBtn">Sync</button>
+      <button id="codeBtn">Code</button>
+      <button id="themeBtn">Theme</button>
+    </div>
+    <div class="row">
+      <button id="saveBtn">Save MP4</button>
+      <button id="hideBtn" aria-label="Hide UI">👁</button>
+    </div>
+  </div>
+
+  <button id="pill">Show UI</button>
+  <div id="toast">Ready</div>
+  <audio id="audio" preload="auto" crossorigin="anonymous"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
